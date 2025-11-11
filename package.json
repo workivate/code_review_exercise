@@ -4,12 +4,12 @@
   "description": "A Code Review Exercise",
   "main": "index.js",
   "scripts": {
-    "test": "jest"
+    "test": "jest --coverage",
+    "test:watch": "jest --watch"
   },
   "author": "Rob Waller <robert.waller@lifeworks.com>",
   "license": "MIT",
   "dependencies": {
-    "fs": "^0.0.1-security",
     "typescript": "^4.7.4"
   },
   "devDependencies": {
